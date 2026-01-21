@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title> My Page</title>
+</head>
+<body>
+<h2>{{ question }}</h2>
+<form method="POST" action="test">
+{% for ans in answers %}
+    <p><input type="radio" name="flashki" value="{{ans}}">{{ans}}</p>
+    {% endfor %}
+<p><input type="submit" value="Отправить"></p>
+</form>
+</body>
+</html>
